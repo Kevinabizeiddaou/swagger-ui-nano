@@ -1,0 +1,33 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Exchange API",
+    "description": "API documentation for exchange system",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/transaction": {
+      "get": {
+        "summary": "Sample endpoint",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "example": {
+                  "message": "Replace this with your implementation"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {},
+    "requestBodies": {},
+    "responses": {},
+    "securitySchemes": {}
+  }
+}
